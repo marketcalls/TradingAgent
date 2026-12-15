@@ -364,6 +364,12 @@ This software carries out your instructions and shows you data. It does not give
 advice and will not tell you what to buy or sell. Trading carries risk of loss. You are
 responsible for every order you approve.
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## Licence
 
 MIT - see [LICENSE](LICENSE).
